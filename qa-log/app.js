@@ -3,7 +3,7 @@
 // hatakeyamasw-dev/gyomu-kaizen (private) の tools/qa-log/data/qa.json を読み書きする。
 
 const CONFIG = {
-  owner: "hatakeyamasw-dev",
+  owner: "nippon-c",
   repo: "gyomu-kaizen",
   branch: "main",
   path: "tools/qa-log/data/qa.json",
